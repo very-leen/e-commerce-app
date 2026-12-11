@@ -1,0 +1,46 @@
+{
+    "sneakers": [
+        {
+            "id": "1",
+            "name": "TGOW Retro Basketball",
+            "image": "./images/TGOW.jpg",
+            "price": 150.99
+        },
+        {
+            "id": "2",
+            "name": "GRBR high top",
+            "image": "./images/GRBR.jpg",
+            "price": 223.98
+        },
+        {
+            "id": "3",
+            "name": "Nike Air Zoom Pegasus",
+            "image": "./images/zoom.jpeg",
+            "price": 95.99
+        },
+        {
+            "id": "4",
+            "name": "adidas NMD R1",
+            "image": "./images/NMD.jpg",
+            "price": 107.11
+        },
+        {
+            "id": "5",
+            "name": "AF1 low Cactus Jack",
+            "image": "./images/cactus.jpg",
+            "price": 160.37
+        },
+        {
+            "id": "6",
+            "name": "New Balance BK7",
+            "image": "./images/NewBalance.jpg",
+            "price": 250.99
+        },
+        {
+            "id": "7",
+            "name": "Puma Speedcat",
+            "image": "./images/puma.jpg",
+            "price": 83.85
+        }
+    ]
+}

@@ -1,0 +1,76 @@
+/* Basic resets and container */
+.header-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 200px;
+    overflow: hidden;
+    /* Hides the logo when it slides off-screen */
+    font-family: 'Arial Black', Impact, sans-serif;
+}
+
+/* 1. THE LOGO TEXT & STRIPES */
+.logo-text {
+    font-size: 6rem;
+    color: #0066cc;
+    /* IBM Blue */
+    font-weight: 900;
+    letter-spacing: -2px;
+    margin: 0;
+    text-transform: uppercase;
+
+    /* Skew it to slant right */
+    transform: skewX(-12deg);
+
+    /* The Striped Mask Magic */
+    -webkit-mask-image: repeating-linear-gradient(to bottom,
+            black,
+            black 12px,
+            transparent 12px,
+            transparent 18px);
+    mask-image: repeating-linear-gradient(to bottom,
+            black,
+            black 12px,
+            transparent 12px,
+            transparent 18px);
+
+    /* Hide it initially off-screen to the left */
+    opacity: 0;
+    translate: -100vw 0;
+}
+
+/* 2. THE ANIMATION SEQUENCE */
+.animate-slide {
+    /* Runs the animation once, takes 2.5 seconds total */
+    animation: swooshIn 2.5s cubic-bezier(0.25, 0.1, 0.25, 1) forwards;
+}
+
+@keyframes swooshIn {
+    0% {
+        opacity: 1;
+        translate: -100vw 0;
+        /* Starts far left */
+    }
+
+    40% {
+        translate: 20vw 0;
+        /* Overshoots to the right quickly */
+    }
+
+    60% {
+        translate: -10vw 0;
+        /* Bounces back to the left */
+    }
+
+    80% {
+        translate: 5vw 0;
+        /* Overshoots right slightly */
+    }
+
+    100% {
+        opacity: 1;
+        translate: 0 0;
+        /* Stops perfectly in the center */
+    }
+}
