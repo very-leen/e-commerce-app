@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { Link } from 'react-router';
 import '../styles/Header.css'; // Make sure to create this CSS file!
 
 function Header() {
@@ -20,6 +21,8 @@ function Header() {
                     SneakedIn
                 </h1>
             </div>
+            <Link to={'/home'}>HOME</Link>
+            <Link to={'/add'}>ADD NEW SNEAKER</Link>
         </header>
     );
 }
